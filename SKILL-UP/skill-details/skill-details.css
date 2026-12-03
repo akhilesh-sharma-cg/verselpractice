@@ -1,0 +1,61 @@
+@import url("../home/home.css");
+.layout {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 32px;
+  padding: 30px 0;
+}
+.sidenav {
+  position: sticky;
+  top: 100px;
+  align-self: start;
+}
+.sidenav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sidenav a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--navy);
+  font-weight: 600;
+}
+.sidenav a:hover {
+  background: #eaf1fe;
+  color: var(--blue);
+}
+.guide {
+  background: var(--white);
+  box-shadow: var(--sh);
+  border-radius: var(--r);
+  padding: 24px;
+  margin-bottom: 28px;
+}
+.cols3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 850px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .sidenav {
+    position: static;
+    overflow-x: auto;
+  }
+  .sidenav ul {
+    display: flex;
+    gap: 8px;
+  }
+  .sidenav a {
+    white-space: nowrap;
+    background: var(--grey);
+  }
+  .cols3 {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,11 @@
+@import url("../home/home.css");
+.guide {
+  background: var(--white);
+  box-shadow: var(--sh);
+  border-radius: var(--r);
+  padding: 24px;
+  margin: 28px 0;
+}
+.tl-scroll {
+  overflow-x: auto;
+}

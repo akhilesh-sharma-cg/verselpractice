@@ -1,0 +1,39 @@
+@import url("../home/home.css");
+.guide {
+  background: var(--white);
+  box-shadow: var(--sh);
+  border-radius: var(--r);
+  padding: 24px;
+  margin: 28px 0;
+}
+.cols3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.steps li {
+  margin: 6px 0;
+}
+.project-guide {
+  margin: 24px 0;
+  padding: 0 18px;
+  border-radius: var(--r);
+  background: var(--grey);
+}
+.project-guide > summary {
+  padding: 18px 4px;
+  color: var(--blue);
+  font-weight: 700;
+  cursor: pointer;
+}
+.project-guide[open] > summary {
+  border-bottom: 1px solid #cbd5e1;
+}
+.project-guide .guide {
+  margin: 18px 0;
+}
+@media (max-width: 850px) {
+  .cols3 {
+    grid-template-columns: 1fr;
+  }
+}

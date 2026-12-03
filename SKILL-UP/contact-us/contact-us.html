@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us | Skill Up</title>
+    <meta
+      name="description"
+      content="Skill Up helps you discover skills, follow roadmaps and build projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="contact-us.css" />
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="logo" href="../index.html" aria-label="Skill Up home"
+          ><span class="logo-icon" aria-hidden="true"></span
+          ><span class="logo-word">SKILL <b>UP</b></span></a
+        >
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Toggle menu"
+        /><label for="menu-toggle" class="hamburger" aria-hidden="true"
+          ><span></span><span></span><span></span
+        ></label>
+        <div class="nav-panel">
+          <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../explore-skills/explore-skills.html">Explore</a></li>
+            <li><a href="../skill-details/skill-details.html">Resources</a></li>
+            <li>
+              <a href="../practice-projects/practice-projects.html">Projects</a>
+            </li>
+            <li><a href="../about-us/about-us.html">About Us</a></li>
+            <li>
+              <a href="../contact-us/contact-us.html" aria-current="page"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+          <form
+            class="search"
+            action="../explore-skills/explore-skills.html"
+            method="get"
+            role="search"
+          >
+            <label class="sr" for="q"
+              >Search skills, tutorials, resources, roadmaps and projects</label
+            ><input
+              id="q"
+              type="search"
+              name="q"
+              placeholder="Search skills, projects…"
+            /><button type="submit">Search</button>
+          </form>
+          <a
+            class="btn btn-primary"
+            href="../explore-skills/explore-skills.html"
+            >Get Started</a
+          >
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>Questions or Ideas? Talk to Us.</h1>
+          <p class="lead">
+            Reach out about guides, new skills or contributions.
+          </p>
+        </div>
+      </section>
+      <section class="section container">
+        <div class="grid">
+          <div class="card pad">
+            <h3>Email</h3>
+            <p>
+              <a href="mailto:hello@skillup.com">hello@skillup.com</a
+              ><br />Placeholder until a real address is supplied.
+            </p>
+          </div>
+          <div class="card pad">
+            <h3>Social Media</h3>
+            <p>LinkedIn, YouTube, Instagram and GitHub (placeholder links).</p>
+          </div>
+          <div class="card pad">
+            <h3>Learning Guides</h3>
+            <p>
+              <a href="../skill-details/skill-details.html"
+                >Browse the guides</a
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section soft">
+        <div class="container split">
+          <div>
+            <h2>Send a message</h2>
+            <p>
+              This form opens your email app using a mailto link. Reliable
+              delivery needs a backend or an external form service, and no
+              database is connected.
+            </p>
+            <ul>
+              <li>
+                <a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a>
+              </li>
+              <li>
+                <a href="https://www.youtube.com/" rel="noopener">YouTube</a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/" rel="noopener"
+                  >Instagram</a
+                >
+              </li>
+              <li><a href="https://github.com/" rel="noopener">GitHub</a></li>
+            </ul>
+          </div>
+          <form
+            class="form card pad"
+            action="mailto:hello@skillup.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <label for="n">Name</label
+            ><input id="n" name="name" required /><label for="e">Email</label
+            ><input id="e" name="email" type="email" required /><label for="s"
+              >Subject</label
+            ><input id="s" name="subject" required /><label for="m"
+              >Message</label
+            ><textarea id="m" name="message" rows="5" required></textarea
+            ><button class="btn btn-primary" type="submit">Send message</button>
+          </form>
+        </div>
+      </section>
+      <section class="section container narrow">
+        <h2>Contact FAQ</h2>
+        <div class="faq">
+          <details>
+            <summary>Can I ask about a learning guide?</summary>
+            <p>Yes. Tell us which guide and what was unclear.</p>
+          </details>
+          <details>
+            <summary>Can I suggest a new skill?</summary>
+            <p>Yes. Share the skill and why learners would want it.</p>
+          </details>
+          <details>
+            <summary>Does Skill Up promise jobs?</summary>
+            <p>
+              No. Skill Up offers learning guidance, not placement or guaranteed
+              career outcomes.
+            </p>
+          </details>
+          <details>
+            <summary>How fast will I get a reply?</summary>
+            <p>
+              No fixed response time is promised while the contact address is a
+              placeholder.
+            </p>
+          </details>
+          <details>
+            <summary>Can I contribute a tutorial or project?</summary>
+            <p>Yes. Send a short outline and a link to your work.</p>
+          </details>
+        </div>
+      </section>
+      <p class="btt container"><a href="#top">Back to top</a></p>
+    </main>
+    <footer class="site-footer">
+      <div class="container foot-grid">
+        <div>
+          <a class="logo" href="../index.html" aria-label="Skill Up home"
+            ><span class="logo-icon" aria-hidden="true"></span
+            ><span class="logo-word">SKILL <b>UP</b></span></a
+          >
+          <p>
+            Skill Up organizes guides, roadmaps and projects so learning is
+            easier to navigate.
+          </p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li>
+              <a href="../explore-skills/explore-skills.html">Explore Skills</a>
+            </li>
+            <li>
+              <a href="../skill-details/skill-details.html"
+                >Learning Resources</a
+              >
+            </li>
+            <li>
+              <a href="../learning-roadmap/learning-roadmap.html">Roadmaps</a>
+            </li>
+            <li>
+              <a href="../practice-projects/practice-projects.html">Projects</a>
+            </li>
+            <li><a href="../about-us/about-us.html">About Us</a></li>
+            <li><a href="../contact-us/contact-us.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Skills</h2>
+          <ul>
+            <li>
+              <a href="../skill-details/skill-details.html#web-development"
+                >Web Development</a
+              >
+            </li>
+            <li>
+              <a href="../skill-details/skill-details.html#programming"
+                >Programming</a
+              >
+            </li>
+            <li>
+              <a href="../skill-details/skill-details.html#ai-technology"
+                >AI & Technology</a
+              >
+            </li>
+            <li>
+              <a href="../skill-details/skill-details.html#graphic-design"
+                >Graphic Design</a
+              >
+            </li>
+            <li>
+              <a href="../skill-details/skill-details.html#digital-marketing"
+                >Digital Marketing</a
+              >
+            </li>
+            <li>
+              <a href="../skill-details/skill-details.html#business"
+                >Business</a
+              >
+            </li>
+            <li>
+              <a href="../skill-details/skill-details.html#communication"
+                >Communication</a
+              >
+            </li>
+            <li>
+              <a href="../skill-details/skill-details.html#career-development"
+                >Career Development</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2>Connect</h2>
+          <ul>
+            <li>
+              <a href="mailto:hello@skillup.com">hello@skillup.com</a>
+              (placeholder)
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/" rel="noopener">YouTube</a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/" rel="noopener">Instagram</a>
+            </li>
+            <li><a href="https://www.github.com/" rel="noopener">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy container">
+        © 2026 Skill Up. Social links are placeholders until official profiles
+        exist.
+      </p>
+    </footer>
+    <a class="help-btn" href="../contact-us/contact-us.html">Help</a>
+  </body>
+</html>
